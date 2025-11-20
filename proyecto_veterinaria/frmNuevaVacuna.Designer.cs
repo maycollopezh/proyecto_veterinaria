@@ -73,7 +73,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(606, 349);
+            label7.Location = new Point(623, 349);
             label7.Name = "label7";
             label7.Size = new Size(41, 20);
             label7.TabIndex = 40;
@@ -135,7 +135,7 @@
             // 
             // btnBuscarMascota
             // 
-            btnBuscarMascota.Location = new Point(672, 65);
+            btnBuscarMascota.Location = new Point(689, 65);
             btnBuscarMascota.Margin = new Padding(3, 4, 3, 4);
             btnBuscarMascota.Name = "btnBuscarMascota";
             btnBuscarMascota.Size = new Size(86, 31);
@@ -146,7 +146,7 @@
             // 
             // txtTipo
             // 
-            txtTipo.Location = new Point(446, 288);
+            txtTipo.Location = new Point(463, 288);
             txtTipo.Margin = new Padding(3, 4, 3, 4);
             txtTipo.Name = "txtTipo";
             txtTipo.Size = new Size(114, 27);
@@ -154,7 +154,7 @@
             // 
             // txtPropApellido
             // 
-            txtPropApellido.Location = new Point(446, 233);
+            txtPropApellido.Location = new Point(463, 233);
             txtPropApellido.Margin = new Padding(3, 4, 3, 4);
             txtPropApellido.Name = "txtPropApellido";
             txtPropApellido.Size = new Size(166, 27);
@@ -162,7 +162,7 @@
             // 
             // txtPropNombre
             // 
-            txtPropNombre.Location = new Point(446, 183);
+            txtPropNombre.Location = new Point(463, 183);
             txtPropNombre.Margin = new Padding(3, 4, 3, 4);
             txtPropNombre.Name = "txtPropNombre";
             txtPropNombre.Size = new Size(166, 27);
@@ -170,7 +170,7 @@
             // 
             // txtNombreMascota
             // 
-            txtNombreMascota.Location = new Point(446, 131);
+            txtNombreMascota.Location = new Point(463, 131);
             txtNombreMascota.Margin = new Padding(3, 4, 3, 4);
             txtNombreMascota.Name = "txtNombreMascota";
             txtNombreMascota.Size = new Size(166, 27);
@@ -178,7 +178,7 @@
             // 
             // txtRaza
             // 
-            txtRaza.Location = new Point(649, 339);
+            txtRaza.Location = new Point(666, 339);
             txtRaza.Margin = new Padding(3, 4, 3, 4);
             txtRaza.Name = "txtRaza";
             txtRaza.Size = new Size(114, 27);
@@ -186,7 +186,7 @@
             // 
             // txtSexo
             // 
-            txtSexo.Location = new Point(446, 339);
+            txtSexo.Location = new Point(463, 339);
             txtSexo.Margin = new Padding(3, 4, 3, 4);
             txtSexo.Name = "txtSexo";
             txtSexo.Size = new Size(114, 27);
@@ -194,7 +194,7 @@
             // 
             // txtIdMascota
             // 
-            txtIdMascota.Location = new Point(446, 67);
+            txtIdMascota.Location = new Point(463, 67);
             txtIdMascota.Margin = new Padding(3, 4, 3, 4);
             txtIdMascota.Name = "txtIdMascota";
             txtIdMascota.Size = new Size(185, 27);
@@ -396,10 +396,10 @@
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(40, 65);
+            pictureBox1.Location = new Point(6, 13);
             pictureBox1.Margin = new Padding(3, 4, 3, 4);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(253, 313);
+            pictureBox1.Size = new Size(302, 384);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 62;
             pictureBox1.TabStop = false;
