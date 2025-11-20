@@ -51,5 +51,15 @@ namespace proyecto_veterinaria
             MessageBox.Show("Receta guardada e impresa (simulado).");
             this.Close(); // Generalmente al guardar la receta se cierra
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label12_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

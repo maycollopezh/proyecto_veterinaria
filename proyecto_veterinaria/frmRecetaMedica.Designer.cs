@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmRecetaMedica));
             label7 = new Label();
             label6 = new Label();
             label5 = new Label();
@@ -55,12 +56,15 @@
             label9 = new Label();
             label10 = new Label();
             label11 = new Label();
+            pictureBox2 = new PictureBox();
+            label12 = new Label();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(683, 103);
+            label7.Location = new Point(437, 216);
             label7.Name = "label7";
             label7.Size = new Size(31, 15);
             label7.TabIndex = 40;
@@ -69,7 +73,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(567, 103);
+            label6.Location = new Point(274, 216);
             label6.Name = "label6";
             label6.Size = new Size(31, 15);
             label6.TabIndex = 39;
@@ -78,7 +82,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(441, 103);
+            label5.Location = new Point(272, 187);
             label5.Name = "label5";
             label5.Size = new Size(31, 15);
             label5.TabIndex = 38;
@@ -87,7 +91,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(278, 103);
+            label4.Location = new Point(193, 158);
             label4.Name = "label4";
             label4.Size = new Size(112, 15);
             label4.TabIndex = 37;
@@ -96,7 +100,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(148, 103);
+            label3.Location = new Point(193, 129);
             label3.Name = "label3";
             label3.Size = new Size(112, 15);
             label3.TabIndex = 36;
@@ -105,7 +109,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(33, 103);
+            label2.Location = new Point(206, 100);
             label2.Name = "label2";
             label2.Size = new Size(99, 15);
             label2.TabIndex = 35;
@@ -114,15 +118,16 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(123, 46);
+            label1.Location = new Point(239, 57);
             label1.Name = "label1";
             label1.Size = new Size(66, 15);
             label1.TabIndex = 34;
             label1.Text = "ID Mascota";
+            label1.Click += label1_Click;
             // 
             // btnBuscarMascota
             // 
-            btnBuscarMascota.Location = new Point(425, 38);
+            btnBuscarMascota.Location = new Point(499, 48);
             btnBuscarMascota.Name = "btnBuscarMascota";
             btnBuscarMascota.Size = new Size(75, 23);
             btnBuscarMascota.TabIndex = 33;
@@ -132,85 +137,86 @@
             // 
             // txtTipo
             // 
-            txtTipo.Location = new Point(410, 121);
+            txtTipo.Location = new Point(311, 179);
             txtTipo.Name = "txtTipo";
             txtTipo.Size = new Size(100, 23);
             txtTipo.TabIndex = 32;
             // 
             // txtPropApellido
             // 
-            txtPropApellido.Location = new Point(283, 121);
+            txtPropApellido.Location = new Point(311, 150);
             txtPropApellido.Name = "txtPropApellido";
-            txtPropApellido.Size = new Size(100, 23);
+            txtPropApellido.Size = new Size(134, 23);
             txtPropApellido.TabIndex = 31;
             // 
             // txtPropNombre
             // 
-            txtPropNombre.Location = new Point(160, 121);
+            txtPropNombre.Location = new Point(311, 121);
             txtPropNombre.Name = "txtPropNombre";
-            txtPropNombre.Size = new Size(100, 23);
+            txtPropNombre.Size = new Size(134, 23);
             txtPropNombre.TabIndex = 30;
             // 
             // txtNombreMascota
             // 
-            txtNombreMascota.Location = new Point(32, 121);
+            txtNombreMascota.Location = new Point(311, 92);
             txtNombreMascota.Name = "txtNombreMascota";
-            txtNombreMascota.Size = new Size(100, 23);
+            txtNombreMascota.Size = new Size(134, 23);
             txtNombreMascota.TabIndex = 29;
             // 
             // txtRaza
             // 
-            txtRaza.Location = new Point(650, 121);
+            txtRaza.Location = new Point(474, 208);
             txtRaza.Name = "txtRaza";
             txtRaza.Size = new Size(100, 23);
             txtRaza.TabIndex = 28;
             // 
             // txtSexo
             // 
-            txtSexo.Location = new Point(534, 121);
+            txtSexo.Location = new Point(311, 208);
             txtSexo.Name = "txtSexo";
             txtSexo.Size = new Size(100, 23);
             txtSexo.TabIndex = 27;
             // 
             // txtIdMascota
             // 
-            txtIdMascota.Location = new Point(218, 38);
+            txtIdMascota.Location = new Point(311, 49);
             txtIdMascota.Name = "txtIdMascota";
-            txtIdMascota.Size = new Size(100, 23);
+            txtIdMascota.Size = new Size(157, 23);
             txtIdMascota.TabIndex = 26;
+
             // 
             // txtIdReceta
             // 
-            txtIdReceta.Location = new Point(89, 266);
+            txtIdReceta.Location = new Point(131, 270);
             txtIdReceta.Name = "txtIdReceta";
-            txtIdReceta.Size = new Size(100, 23);
+            txtIdReceta.Size = new Size(138, 23);
             txtIdReceta.TabIndex = 41;
             // 
             // txtCantReceta
             // 
-            txtCantReceta.Location = new Point(344, 266);
+            txtCantReceta.Location = new Point(131, 306);
             txtCantReceta.Name = "txtCantReceta";
-            txtCantReceta.Size = new Size(100, 23);
+            txtCantReceta.Size = new Size(138, 23);
             txtCantReceta.TabIndex = 42;
             // 
             // txtCodExpediente
             // 
-            txtCodExpediente.Location = new Point(218, 266);
+            txtCodExpediente.Location = new Point(421, 270);
             txtCodExpediente.Name = "txtCodExpediente";
-            txtCodExpediente.Size = new Size(100, 23);
+            txtCodExpediente.Size = new Size(139, 23);
             txtCodExpediente.TabIndex = 43;
             // 
             // rtbDetalle
             // 
-            rtbDetalle.Location = new Point(487, 254);
+            rtbDetalle.Location = new Point(131, 348);
             rtbDetalle.Name = "rtbDetalle";
-            rtbDetalle.Size = new Size(100, 96);
+            rtbDetalle.Size = new Size(429, 159);
             rtbDetalle.TabIndex = 44;
             rtbDetalle.Text = "";
             // 
             // btnActualizarExp
             // 
-            btnActualizarExp.Location = new Point(89, 386);
+            btnActualizarExp.Location = new Point(231, 546);
             btnActualizarExp.Name = "btnActualizarExp";
             btnActualizarExp.Size = new Size(137, 23);
             btnActualizarExp.TabIndex = 45;
@@ -219,7 +225,7 @@
             // 
             // btnAgregar
             // 
-            btnAgregar.Location = new Point(283, 386);
+            btnAgregar.Location = new Point(394, 546);
             btnAgregar.Name = "btnAgregar";
             btnAgregar.Size = new Size(75, 23);
             btnAgregar.TabIndex = 46;
@@ -229,7 +235,7 @@
             // 
             // btnLimpiar
             // 
-            btnLimpiar.Location = new Point(453, 386);
+            btnLimpiar.Location = new Point(499, 546);
             btnLimpiar.Name = "btnLimpiar";
             btnLimpiar.Size = new Size(75, 23);
             btnLimpiar.TabIndex = 47;
@@ -239,7 +245,7 @@
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(622, 386);
+            btnSalir.Location = new Point(128, 546);
             btnSalir.Name = "btnSalir";
             btnSalir.Size = new Size(75, 23);
             btnSalir.TabIndex = 48;
@@ -250,7 +256,7 @@
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(114, 248);
+            label8.Location = new Point(66, 278);
             label8.Name = "label8";
             label8.Size = new Size(56, 15);
             label8.TabIndex = 49;
@@ -259,7 +265,7 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.Location = new Point(218, 248);
+            label9.Location = new Point(304, 278);
             label9.Name = "label9";
             label9.Size = new Size(106, 15);
             label9.TabIndex = 50;
@@ -268,7 +274,7 @@
             // label10
             // 
             label10.AutoSize = true;
-            label10.Location = new Point(351, 248);
+            label10.Location = new Point(29, 314);
             label10.Name = "label10";
             label10.Size = new Size(93, 15);
             label10.TabIndex = 51;
@@ -277,17 +283,40 @@
             // label11
             // 
             label11.AutoSize = true;
-            label11.Location = new Point(518, 227);
+            label11.Location = new Point(79, 351);
             label11.Name = "label11";
             label11.Size = new Size(43, 15);
             label11.TabIndex = 52;
             label11.Text = "Detalle";
             // 
+            // pictureBox2
+            // 
+            pictureBox2.BackColor = Color.Transparent;
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(66, 538);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(79, 38);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 53;
+            pictureBox2.TabStop = false;
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Location = new Point(369, 21);
+            label12.Name = "label12";
+            label12.Size = new Size(84, 15);
+            label12.TabIndex = 54;
+            label12.Text = "Receta Médica";
+            label12.Click += label12_Click;
+            // 
             // frmRecetaMedica
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            BackColor = Color.FromArgb(0, 192, 192);
+            ClientSize = new Size(621, 601);
+            Controls.Add(label12);
             Controls.Add(label11);
             Controls.Add(label10);
             Controls.Add(label9);
@@ -315,9 +344,11 @@
             Controls.Add(txtRaza);
             Controls.Add(txtSexo);
             Controls.Add(txtIdMascota);
+            Controls.Add(pictureBox2);
             Name = "frmRecetaMedica";
             Text = "frmRecetaMedica";
             Load += frmRecetaMedica_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -351,5 +382,7 @@
         private Label label9;
         private Label label10;
         private Label label11;
+        private PictureBox pictureBox2;
+        private Label label12;
     }
 }

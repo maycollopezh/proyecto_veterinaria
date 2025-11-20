@@ -43,5 +43,10 @@ namespace proyecto_veterinaria
             // INSERT INTO PELUQUERIA
             MessageBox.Show("Orden de peluquería generada.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
+
+        private void txtCantServicios_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

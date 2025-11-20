@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMenuPrincipal));
             btnNuevoCliente = new Button();
             btnNuevaMascota = new Button();
             btnNuevoMedico = new Button();
@@ -38,11 +39,36 @@
             btnAccesoPeluqueria = new Button();
             btnAccesoConsulta = new Button();
             btnAccesoHistorial = new Button();
+            pictureBox2 = new PictureBox();
+            label3 = new Label();
+            pictureBox3 = new PictureBox();
+            pictureBox1 = new PictureBox();
+            pictureBox4 = new PictureBox();
+            pictureBox5 = new PictureBox();
+            pictureBox6 = new PictureBox();
+            pictureBox7 = new PictureBox();
+            pictureBox8 = new PictureBox();
+            pictureBox9 = new PictureBox();
+            pictureBox10 = new PictureBox();
+            pictureBox11 = new PictureBox();
+            pictureBox12 = new PictureBox();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox7).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox8).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox10).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox11).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox12).BeginInit();
             SuspendLayout();
             // 
             // btnNuevoCliente
             // 
-            btnNuevoCliente.Location = new Point(16, 36);
+            btnNuevoCliente.Location = new Point(59, 190);
             btnNuevoCliente.Name = "btnNuevoCliente";
             btnNuevoCliente.Size = new Size(112, 23);
             btnNuevoCliente.TabIndex = 0;
@@ -52,7 +78,7 @@
             // 
             // btnNuevaMascota
             // 
-            btnNuevaMascota.Location = new Point(16, 109);
+            btnNuevaMascota.Location = new Point(59, 233);
             btnNuevaMascota.Name = "btnNuevaMascota";
             btnNuevaMascota.Size = new Size(112, 23);
             btnNuevaMascota.TabIndex = 1;
@@ -62,7 +88,7 @@
             // 
             // btnNuevoMedico
             // 
-            btnNuevoMedico.Location = new Point(16, 167);
+            btnNuevoMedico.Location = new Point(59, 274);
             btnNuevoMedico.Name = "btnNuevoMedico";
             btnNuevoMedico.Size = new Size(112, 23);
             btnNuevoMedico.TabIndex = 2;
@@ -72,7 +98,7 @@
             // 
             // btnActualizar
             // 
-            btnActualizar.Location = new Point(16, 231);
+            btnActualizar.Location = new Point(59, 315);
             btnActualizar.Name = "btnActualizar";
             btnActualizar.Size = new Size(75, 23);
             btnActualizar.TabIndex = 3;
@@ -82,7 +108,7 @@
             // 
             // btnConsultar
             // 
-            btnConsultar.Location = new Point(16, 282);
+            btnConsultar.Location = new Point(59, 358);
             btnConsultar.Name = "btnConsultar";
             btnConsultar.Size = new Size(75, 23);
             btnConsultar.TabIndex = 4;
@@ -92,7 +118,7 @@
             // 
             // btnCerrar
             // 
-            btnCerrar.Location = new Point(16, 346);
+            btnCerrar.Location = new Point(66, 408);
             btnCerrar.Name = "btnCerrar";
             btnCerrar.Size = new Size(75, 23);
             btnCerrar.TabIndex = 5;
@@ -102,7 +128,7 @@
             // 
             // btnAccesoVacunas
             // 
-            btnAccesoVacunas.Location = new Point(264, 36);
+            btnAccesoVacunas.Location = new Point(227, 155);
             btnAccesoVacunas.Name = "btnAccesoVacunas";
             btnAccesoVacunas.Size = new Size(75, 23);
             btnAccesoVacunas.TabIndex = 6;
@@ -112,7 +138,7 @@
             // 
             // btnAccesoPeluqueria
             // 
-            btnAccesoPeluqueria.Location = new Point(372, 36);
+            btnAccesoPeluqueria.Location = new Point(354, 155);
             btnAccesoPeluqueria.Name = "btnAccesoPeluqueria";
             btnAccesoPeluqueria.Size = new Size(75, 23);
             btnAccesoPeluqueria.TabIndex = 7;
@@ -122,7 +148,7 @@
             // 
             // btnAccesoConsulta
             // 
-            btnAccesoConsulta.Location = new Point(484, 36);
+            btnAccesoConsulta.Location = new Point(472, 155);
             btnAccesoConsulta.Name = "btnAccesoConsulta";
             btnAccesoConsulta.Size = new Size(75, 23);
             btnAccesoConsulta.TabIndex = 8;
@@ -132,7 +158,7 @@
             // 
             // btnAccesoHistorial
             // 
-            btnAccesoHistorial.Location = new Point(602, 36);
+            btnAccesoHistorial.Location = new Point(585, 155);
             btnAccesoHistorial.Name = "btnAccesoHistorial";
             btnAccesoHistorial.Size = new Size(75, 23);
             btnAccesoHistorial.TabIndex = 9;
@@ -140,24 +166,192 @@
             btnAccesoHistorial.UseVisualStyleBackColor = true;
             btnAccesoHistorial.Click += btnAccesoHistorial_Click;
             // 
+            // pictureBox2
+            // 
+            pictureBox2.BackColor = Color.Transparent;
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(3, 400);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(79, 38);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 10;
+            pictureBox2.TabStop = false;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(376, 34);
+            label3.Name = "label3";
+            label3.Size = new Size(102, 15);
+            label3.TabIndex = 11;
+            label3.Text = "Veterinaria Gotitas";
+            // 
+            // pictureBox3
+            // 
+            pictureBox3.BackColor = Color.Transparent;
+            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
+            pictureBox3.Location = new Point(206, 27);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(107, 161);
+            pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox3.TabIndex = 12;
+            pictureBox3.TabStop = false;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.Transparent;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(319, 35);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(131, 139);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 13;
+            pictureBox1.TabStop = false;
+            // 
+            // pictureBox4
+            // 
+            pictureBox4.BackColor = Color.Transparent;
+            pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
+            pictureBox4.Location = new Point(453, 58);
+            pictureBox4.Name = "pictureBox4";
+            pictureBox4.Size = new Size(116, 99);
+            pictureBox4.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox4.TabIndex = 14;
+            pictureBox4.TabStop = false;
+            // 
+            // pictureBox5
+            // 
+            pictureBox5.BackColor = Color.Transparent;
+            pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
+            pictureBox5.Location = new Point(577, 55);
+            pictureBox5.Name = "pictureBox5";
+            pictureBox5.Size = new Size(91, 99);
+            pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox5.TabIndex = 15;
+            pictureBox5.TabStop = false;
+            // 
+            // pictureBox6
+            // 
+            pictureBox6.BackColor = Color.Transparent;
+            pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
+            pictureBox6.Location = new Point(3, 8);
+            pictureBox6.Name = "pictureBox6";
+            pictureBox6.Size = new Size(175, 169);
+            pictureBox6.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox6.TabIndex = 16;
+            pictureBox6.TabStop = false;
+            // 
+            // pictureBox7
+            // 
+            pictureBox7.BackColor = Color.Transparent;
+            pictureBox7.Image = (Image)resources.GetObject("pictureBox7.Image");
+            pictureBox7.Location = new Point(12, 183);
+            pictureBox7.Name = "pictureBox7";
+            pictureBox7.Size = new Size(45, 33);
+            pictureBox7.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox7.TabIndex = 17;
+            pictureBox7.TabStop = false;
+            // 
+            // pictureBox8
+            // 
+            pictureBox8.BackColor = Color.Transparent;
+            pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
+            pictureBox8.Location = new Point(12, 226);
+            pictureBox8.Name = "pictureBox8";
+            pictureBox8.Size = new Size(45, 33);
+            pictureBox8.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox8.TabIndex = 18;
+            pictureBox8.TabStop = false;
+            // 
+            // pictureBox9
+            // 
+            pictureBox9.BackColor = Color.Transparent;
+            pictureBox9.Image = (Image)resources.GetObject("pictureBox9.Image");
+            pictureBox9.Location = new Point(12, 269);
+            pictureBox9.Name = "pictureBox9";
+            pictureBox9.Size = new Size(45, 33);
+            pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox9.TabIndex = 19;
+            pictureBox9.TabStop = false;
+            // 
+            // pictureBox10
+            // 
+            pictureBox10.BackColor = Color.Transparent;
+            pictureBox10.Image = (Image)resources.GetObject("pictureBox10.Image");
+            pictureBox10.Location = new Point(12, 309);
+            pictureBox10.Name = "pictureBox10";
+            pictureBox10.Size = new Size(45, 33);
+            pictureBox10.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox10.TabIndex = 20;
+            pictureBox10.TabStop = false;
+            // 
+            // pictureBox11
+            // 
+            pictureBox11.BackColor = Color.Transparent;
+            pictureBox11.Image = (Image)resources.GetObject("pictureBox11.Image");
+            pictureBox11.Location = new Point(12, 353);
+            pictureBox11.Name = "pictureBox11";
+            pictureBox11.Size = new Size(45, 33);
+            pictureBox11.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox11.TabIndex = 21;
+            pictureBox11.TabStop = false;
+            // 
+            // pictureBox12
+            // 
+            pictureBox12.BackColor = Color.Transparent;
+            pictureBox12.Image = (Image)resources.GetObject("pictureBox12.Image");
+            pictureBox12.Location = new Point(192, 194);
+            pictureBox12.Name = "pictureBox12";
+            pictureBox12.Size = new Size(502, 241);
+            pictureBox12.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox12.TabIndex = 22;
+            pictureBox12.TabStop = false;
+            // 
             // frmMenuPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            BackColor = Color.FromArgb(0, 192, 192);
+            ClientSize = new Size(716, 450);
+            Controls.Add(pictureBox12);
+            Controls.Add(pictureBox11);
+            Controls.Add(pictureBox10);
+            Controls.Add(pictureBox9);
+            Controls.Add(pictureBox8);
+            Controls.Add(pictureBox7);
+            Controls.Add(pictureBox6);
+            Controls.Add(label3);
+            Controls.Add(btnCerrar);
+            Controls.Add(pictureBox2);
             Controls.Add(btnAccesoHistorial);
             Controls.Add(btnAccesoConsulta);
             Controls.Add(btnAccesoPeluqueria);
             Controls.Add(btnAccesoVacunas);
-            Controls.Add(btnCerrar);
             Controls.Add(btnConsultar);
             Controls.Add(btnActualizar);
             Controls.Add(btnNuevoMedico);
             Controls.Add(btnNuevaMascota);
             Controls.Add(btnNuevoCliente);
+            Controls.Add(pictureBox3);
+            Controls.Add(pictureBox1);
+            Controls.Add(pictureBox4);
+            Controls.Add(pictureBox5);
             Name = "frmMenuPrincipal";
             Text = "frmMenuPrincipal";
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox4).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox5).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox6).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox7).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox8).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox9).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox10).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox11).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox12).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -172,5 +366,18 @@
         private Button btnAccesoPeluqueria;
         private Button btnAccesoConsulta;
         private Button btnAccesoHistorial;
+        private PictureBox pictureBox2;
+        private Label label3;
+        private PictureBox pictureBox3;
+        private PictureBox pictureBox1;
+        private PictureBox pictureBox4;
+        private PictureBox pictureBox5;
+        private PictureBox pictureBox6;
+        private PictureBox pictureBox7;
+        private PictureBox pictureBox8;
+        private PictureBox pictureBox9;
+        private PictureBox pictureBox10;
+        private PictureBox pictureBox11;
+        private PictureBox pictureBox12;
     }
 }

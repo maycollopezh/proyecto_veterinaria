@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmConsultarDatos));
             btnConPropietario = new Button();
             btnConMascota = new Button();
             btnVerConsulta = new Button();
@@ -36,11 +37,14 @@
             btnConPeluqueria = new Button();
             btnConMedico = new Button();
             btnSalir = new Button();
+            pictureBox2 = new PictureBox();
+            label12 = new Label();
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
             SuspendLayout();
             // 
             // btnConPropietario
             // 
-            btnConPropietario.Location = new Point(98, 101);
+            btnConPropietario.Location = new Point(90, 53);
             btnConPropietario.Name = "btnConPropietario";
             btnConPropietario.Size = new Size(128, 23);
             btnConPropietario.TabIndex = 0;
@@ -50,7 +54,7 @@
             // 
             // btnConMascota
             // 
-            btnConMascota.Location = new Point(260, 101);
+            btnConMascota.Location = new Point(89, 101);
             btnConMascota.Name = "btnConMascota";
             btnConMascota.Size = new Size(119, 23);
             btnConMascota.TabIndex = 1;
@@ -60,7 +64,7 @@
             // 
             // btnVerConsulta
             // 
-            btnVerConsulta.Location = new Point(408, 101);
+            btnVerConsulta.Location = new Point(89, 149);
             btnVerConsulta.Name = "btnVerConsulta";
             btnVerConsulta.Size = new Size(119, 23);
             btnVerConsulta.TabIndex = 2;
@@ -70,7 +74,7 @@
             // 
             // btnVerVacunas
             // 
-            btnVerVacunas.Location = new Point(551, 101);
+            btnVerVacunas.Location = new Point(89, 196);
             btnVerVacunas.Name = "btnVerVacunas";
             btnVerVacunas.Size = new Size(119, 23);
             btnVerVacunas.TabIndex = 3;
@@ -80,7 +84,7 @@
             // 
             // btnVerReceta
             // 
-            btnVerReceta.Location = new Point(98, 325);
+            btnVerReceta.Location = new Point(89, 246);
             btnVerReceta.Name = "btnVerReceta";
             btnVerReceta.Size = new Size(119, 23);
             btnVerReceta.TabIndex = 4;
@@ -89,7 +93,7 @@
             // 
             // btnConPeluqueria
             // 
-            btnConPeluqueria.Location = new Point(252, 325);
+            btnConPeluqueria.Location = new Point(90, 294);
             btnConPeluqueria.Name = "btnConPeluqueria";
             btnConPeluqueria.Size = new Size(127, 23);
             btnConPeluqueria.TabIndex = 5;
@@ -98,7 +102,7 @@
             // 
             // btnConMedico
             // 
-            btnConMedico.Location = new Point(408, 325);
+            btnConMedico.Location = new Point(90, 339);
             btnConMedico.Name = "btnConMedico";
             btnConMedico.Size = new Size(119, 23);
             btnConMedico.TabIndex = 6;
@@ -107,7 +111,7 @@
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(570, 325);
+            btnSalir.Location = new Point(136, 391);
             btnSalir.Name = "btnSalir";
             btnSalir.Size = new Size(75, 23);
             btnSalir.TabIndex = 7;
@@ -115,11 +119,33 @@
             btnSalir.UseVisualStyleBackColor = true;
             btnSalir.Click += btnSalir_Click;
             // 
+            // pictureBox2
+            // 
+            pictureBox2.BackColor = Color.Transparent;
+            pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
+            pictureBox2.Location = new Point(73, 382);
+            pictureBox2.Name = "pictureBox2";
+            pictureBox2.Size = new Size(79, 38);
+            pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox2.TabIndex = 9;
+            pictureBox2.TabStop = false;
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Location = new Point(107, 25);
+            label12.Name = "label12";
+            label12.Size = new Size(91, 15);
+            label12.TabIndex = 55;
+            label12.Text = "Consultar Datos";
+            // 
             // frmConsultarDatos
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            BackColor = Color.FromArgb(0, 192, 192);
+            ClientSize = new Size(293, 450);
+            Controls.Add(label12);
             Controls.Add(btnSalir);
             Controls.Add(btnConMedico);
             Controls.Add(btnConPeluqueria);
@@ -128,10 +154,13 @@
             Controls.Add(btnVerConsulta);
             Controls.Add(btnConMascota);
             Controls.Add(btnConPropietario);
+            Controls.Add(pictureBox2);
             Name = "frmConsultarDatos";
             Text = "frmConsultarDatos";
             Load += frmConsultarDatos_Load;
+            ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -144,5 +173,7 @@
         private Button btnConPeluqueria;
         private Button btnConMedico;
         private Button btnSalir;
+        private PictureBox pictureBox2;
+        private Label label12;
     }
 }
