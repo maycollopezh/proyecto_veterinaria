@@ -47,5 +47,10 @@ namespace proyecto_veterinaria
         private void btnConMascota_Click(object sender, EventArgs e) => btnGeneral_Click(sender, e);
 
         private void btnVerVacunas_Click(object sender, EventArgs e) => btnGeneral_Click(sender, e);
+
+        private void label12_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

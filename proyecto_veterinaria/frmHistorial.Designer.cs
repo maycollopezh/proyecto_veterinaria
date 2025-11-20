@@ -41,9 +41,10 @@
             // 
             // btnHistorialConsultas
             // 
-            btnHistorialConsultas.Location = new Point(88, 60);
+            btnHistorialConsultas.Location = new Point(101, 80);
+            btnHistorialConsultas.Margin = new Padding(3, 4, 3, 4);
             btnHistorialConsultas.Name = "btnHistorialConsultas";
-            btnHistorialConsultas.Size = new Size(75, 23);
+            btnHistorialConsultas.Size = new Size(86, 31);
             btnHistorialConsultas.TabIndex = 0;
             btnHistorialConsultas.Text = "Consultas";
             btnHistorialConsultas.UseVisualStyleBackColor = true;
@@ -51,9 +52,10 @@
             // 
             // btnHistorialVacunas
             // 
-            btnHistorialVacunas.Location = new Point(88, 108);
+            btnHistorialVacunas.Location = new Point(101, 144);
+            btnHistorialVacunas.Margin = new Padding(3, 4, 3, 4);
             btnHistorialVacunas.Name = "btnHistorialVacunas";
-            btnHistorialVacunas.Size = new Size(75, 23);
+            btnHistorialVacunas.Size = new Size(86, 31);
             btnHistorialVacunas.TabIndex = 1;
             btnHistorialVacunas.Text = "Vacunas";
             btnHistorialVacunas.UseVisualStyleBackColor = true;
@@ -61,27 +63,30 @@
             // 
             // btnHistorialRecetas
             // 
-            btnHistorialRecetas.Location = new Point(88, 148);
+            btnHistorialRecetas.Location = new Point(101, 197);
+            btnHistorialRecetas.Margin = new Padding(3, 4, 3, 4);
             btnHistorialRecetas.Name = "btnHistorialRecetas";
-            btnHistorialRecetas.Size = new Size(75, 23);
+            btnHistorialRecetas.Size = new Size(86, 31);
             btnHistorialRecetas.TabIndex = 2;
             btnHistorialRecetas.Text = "Recetas";
             btnHistorialRecetas.UseVisualStyleBackColor = true;
             // 
             // btnHistorialPeluqueria
             // 
-            btnHistorialPeluqueria.Location = new Point(88, 188);
+            btnHistorialPeluqueria.Location = new Point(101, 251);
+            btnHistorialPeluqueria.Margin = new Padding(3, 4, 3, 4);
             btnHistorialPeluqueria.Name = "btnHistorialPeluqueria";
-            btnHistorialPeluqueria.Size = new Size(75, 23);
+            btnHistorialPeluqueria.Size = new Size(86, 31);
             btnHistorialPeluqueria.TabIndex = 3;
             btnHistorialPeluqueria.Text = "Peluqueria";
             btnHistorialPeluqueria.UseVisualStyleBackColor = true;
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(115, 231);
+            btnSalir.Location = new Point(131, 308);
+            btnSalir.Margin = new Padding(3, 4, 3, 4);
             btnSalir.Name = "btnSalir";
-            btnSalir.Size = new Size(75, 23);
+            btnSalir.Size = new Size(86, 31);
             btnSalir.TabIndex = 4;
             btnSalir.Text = "Salir";
             btnSalir.UseVisualStyleBackColor = true;
@@ -91,9 +96,10 @@
             // 
             pictureBox2.BackColor = Color.Transparent;
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(50, 224);
+            pictureBox2.Location = new Point(57, 299);
+            pictureBox2.Margin = new Padding(3, 4, 3, 4);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(79, 38);
+            pictureBox2.Size = new Size(90, 51);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 9;
             pictureBox2.TabStop = false;
@@ -101,18 +107,19 @@
             // label12
             // 
             label12.AutoSize = true;
-            label12.Location = new Point(88, 25);
+            label12.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.Location = new Point(75, 27);
             label12.Name = "label12";
-            label12.Size = new Size(51, 15);
+            label12.Size = new Size(128, 38);
             label12.TabIndex = 55;
             label12.Text = "Historial";
             // 
             // frmHistorial
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(0, 192, 192);
-            ClientSize = new Size(239, 299);
+            ClientSize = new Size(273, 399);
             Controls.Add(label12);
             Controls.Add(btnSalir);
             Controls.Add(btnHistorialPeluqueria);
@@ -120,6 +127,7 @@
             Controls.Add(btnHistorialVacunas);
             Controls.Add(btnHistorialConsultas);
             Controls.Add(pictureBox2);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmHistorial";
             Text = "frmHistorial";
             Load += frmHistorial_Load;

@@ -43,5 +43,10 @@ namespace proyecto_veterinaria
             // INSERT INTO VACUNAS
             MessageBox.Show("Vacuna registrada.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
+
+        private void label13_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

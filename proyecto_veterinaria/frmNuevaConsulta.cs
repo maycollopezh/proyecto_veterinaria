@@ -78,5 +78,10 @@ namespace proyecto_veterinaria
             // Lógica para actualizar estado del historial clínico
             MessageBox.Show("Expediente actualizado.");
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -68,9 +68,10 @@
             // 
             // btnNuevoCliente
             // 
-            btnNuevoCliente.Location = new Point(59, 190);
+            btnNuevoCliente.Location = new Point(67, 253);
+            btnNuevoCliente.Margin = new Padding(3, 4, 3, 4);
             btnNuevoCliente.Name = "btnNuevoCliente";
-            btnNuevoCliente.Size = new Size(112, 23);
+            btnNuevoCliente.Size = new Size(128, 31);
             btnNuevoCliente.TabIndex = 0;
             btnNuevoCliente.Text = "Nuevo Cliente";
             btnNuevoCliente.UseVisualStyleBackColor = true;
@@ -78,9 +79,10 @@
             // 
             // btnNuevaMascota
             // 
-            btnNuevaMascota.Location = new Point(59, 233);
+            btnNuevaMascota.Location = new Point(67, 311);
+            btnNuevaMascota.Margin = new Padding(3, 4, 3, 4);
             btnNuevaMascota.Name = "btnNuevaMascota";
-            btnNuevaMascota.Size = new Size(112, 23);
+            btnNuevaMascota.Size = new Size(128, 31);
             btnNuevaMascota.TabIndex = 1;
             btnNuevaMascota.Text = "Nueva Mascota";
             btnNuevaMascota.UseVisualStyleBackColor = true;
@@ -88,9 +90,10 @@
             // 
             // btnNuevoMedico
             // 
-            btnNuevoMedico.Location = new Point(59, 274);
+            btnNuevoMedico.Location = new Point(67, 365);
+            btnNuevoMedico.Margin = new Padding(3, 4, 3, 4);
             btnNuevoMedico.Name = "btnNuevoMedico";
-            btnNuevoMedico.Size = new Size(112, 23);
+            btnNuevoMedico.Size = new Size(128, 31);
             btnNuevoMedico.TabIndex = 2;
             btnNuevoMedico.Text = "Nuevo Médico";
             btnNuevoMedico.UseVisualStyleBackColor = true;
@@ -98,9 +101,10 @@
             // 
             // btnActualizar
             // 
-            btnActualizar.Location = new Point(59, 315);
+            btnActualizar.Location = new Point(67, 420);
+            btnActualizar.Margin = new Padding(3, 4, 3, 4);
             btnActualizar.Name = "btnActualizar";
-            btnActualizar.Size = new Size(75, 23);
+            btnActualizar.Size = new Size(86, 31);
             btnActualizar.TabIndex = 3;
             btnActualizar.Text = "Actualizar";
             btnActualizar.UseVisualStyleBackColor = true;
@@ -108,9 +112,10 @@
             // 
             // btnConsultar
             // 
-            btnConsultar.Location = new Point(59, 358);
+            btnConsultar.Location = new Point(67, 477);
+            btnConsultar.Margin = new Padding(3, 4, 3, 4);
             btnConsultar.Name = "btnConsultar";
-            btnConsultar.Size = new Size(75, 23);
+            btnConsultar.Size = new Size(86, 31);
             btnConsultar.TabIndex = 4;
             btnConsultar.Text = "Consultar";
             btnConsultar.UseVisualStyleBackColor = true;
@@ -118,9 +123,10 @@
             // 
             // btnCerrar
             // 
-            btnCerrar.Location = new Point(66, 408);
+            btnCerrar.Location = new Point(75, 544);
+            btnCerrar.Margin = new Padding(3, 4, 3, 4);
             btnCerrar.Name = "btnCerrar";
-            btnCerrar.Size = new Size(75, 23);
+            btnCerrar.Size = new Size(86, 31);
             btnCerrar.TabIndex = 5;
             btnCerrar.Text = "Cerrar";
             btnCerrar.UseVisualStyleBackColor = true;
@@ -128,9 +134,10 @@
             // 
             // btnAccesoVacunas
             // 
-            btnAccesoVacunas.Location = new Point(227, 155);
+            btnAccesoVacunas.Location = new Point(259, 207);
+            btnAccesoVacunas.Margin = new Padding(3, 4, 3, 4);
             btnAccesoVacunas.Name = "btnAccesoVacunas";
-            btnAccesoVacunas.Size = new Size(75, 23);
+            btnAccesoVacunas.Size = new Size(86, 31);
             btnAccesoVacunas.TabIndex = 6;
             btnAccesoVacunas.Text = "Vacunas";
             btnAccesoVacunas.UseVisualStyleBackColor = true;
@@ -138,9 +145,10 @@
             // 
             // btnAccesoPeluqueria
             // 
-            btnAccesoPeluqueria.Location = new Point(354, 155);
+            btnAccesoPeluqueria.Location = new Point(405, 207);
+            btnAccesoPeluqueria.Margin = new Padding(3, 4, 3, 4);
             btnAccesoPeluqueria.Name = "btnAccesoPeluqueria";
-            btnAccesoPeluqueria.Size = new Size(75, 23);
+            btnAccesoPeluqueria.Size = new Size(86, 31);
             btnAccesoPeluqueria.TabIndex = 7;
             btnAccesoPeluqueria.Text = "Peluquería";
             btnAccesoPeluqueria.UseVisualStyleBackColor = true;
@@ -148,9 +156,10 @@
             // 
             // btnAccesoConsulta
             // 
-            btnAccesoConsulta.Location = new Point(472, 155);
+            btnAccesoConsulta.Location = new Point(539, 207);
+            btnAccesoConsulta.Margin = new Padding(3, 4, 3, 4);
             btnAccesoConsulta.Name = "btnAccesoConsulta";
-            btnAccesoConsulta.Size = new Size(75, 23);
+            btnAccesoConsulta.Size = new Size(86, 31);
             btnAccesoConsulta.TabIndex = 8;
             btnAccesoConsulta.Text = "Consulta";
             btnAccesoConsulta.UseVisualStyleBackColor = true;
@@ -158,9 +167,10 @@
             // 
             // btnAccesoHistorial
             // 
-            btnAccesoHistorial.Location = new Point(585, 155);
+            btnAccesoHistorial.Location = new Point(669, 207);
+            btnAccesoHistorial.Margin = new Padding(3, 4, 3, 4);
             btnAccesoHistorial.Name = "btnAccesoHistorial";
-            btnAccesoHistorial.Size = new Size(75, 23);
+            btnAccesoHistorial.Size = new Size(86, 31);
             btnAccesoHistorial.TabIndex = 9;
             btnAccesoHistorial.Text = "Historial";
             btnAccesoHistorial.UseVisualStyleBackColor = true;
@@ -170,9 +180,10 @@
             // 
             pictureBox2.BackColor = Color.Transparent;
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(3, 400);
+            pictureBox2.Location = new Point(3, 533);
+            pictureBox2.Margin = new Padding(3, 4, 3, 4);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(79, 38);
+            pictureBox2.Size = new Size(90, 51);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 10;
             pictureBox2.TabStop = false;
@@ -180,9 +191,10 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(376, 34);
+            label3.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold);
+            label3.Location = new Point(316, 11);
             label3.Name = "label3";
-            label3.Size = new Size(102, 15);
+            label3.Size = new Size(262, 38);
             label3.TabIndex = 11;
             label3.Text = "Veterinaria Gotitas";
             // 
@@ -190,9 +202,10 @@
             // 
             pictureBox3.BackColor = Color.Transparent;
             pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
-            pictureBox3.Location = new Point(206, 27);
+            pictureBox3.Location = new Point(235, 36);
+            pictureBox3.Margin = new Padding(3, 4, 3, 4);
             pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(107, 161);
+            pictureBox3.Size = new Size(122, 215);
             pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox3.TabIndex = 12;
             pictureBox3.TabStop = false;
@@ -201,9 +214,10 @@
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(319, 35);
+            pictureBox1.Location = new Point(365, 47);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(131, 139);
+            pictureBox1.Size = new Size(150, 185);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 13;
             pictureBox1.TabStop = false;
@@ -212,9 +226,10 @@
             // 
             pictureBox4.BackColor = Color.Transparent;
             pictureBox4.Image = (Image)resources.GetObject("pictureBox4.Image");
-            pictureBox4.Location = new Point(453, 58);
+            pictureBox4.Location = new Point(518, 77);
+            pictureBox4.Margin = new Padding(3, 4, 3, 4);
             pictureBox4.Name = "pictureBox4";
-            pictureBox4.Size = new Size(116, 99);
+            pictureBox4.Size = new Size(133, 132);
             pictureBox4.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox4.TabIndex = 14;
             pictureBox4.TabStop = false;
@@ -223,9 +238,10 @@
             // 
             pictureBox5.BackColor = Color.Transparent;
             pictureBox5.Image = (Image)resources.GetObject("pictureBox5.Image");
-            pictureBox5.Location = new Point(577, 55);
+            pictureBox5.Location = new Point(659, 73);
+            pictureBox5.Margin = new Padding(3, 4, 3, 4);
             pictureBox5.Name = "pictureBox5";
-            pictureBox5.Size = new Size(91, 99);
+            pictureBox5.Size = new Size(104, 132);
             pictureBox5.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox5.TabIndex = 15;
             pictureBox5.TabStop = false;
@@ -234,9 +250,10 @@
             // 
             pictureBox6.BackColor = Color.Transparent;
             pictureBox6.Image = (Image)resources.GetObject("pictureBox6.Image");
-            pictureBox6.Location = new Point(3, 8);
+            pictureBox6.Location = new Point(3, 11);
+            pictureBox6.Margin = new Padding(3, 4, 3, 4);
             pictureBox6.Name = "pictureBox6";
-            pictureBox6.Size = new Size(175, 169);
+            pictureBox6.Size = new Size(200, 225);
             pictureBox6.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox6.TabIndex = 16;
             pictureBox6.TabStop = false;
@@ -245,9 +262,10 @@
             // 
             pictureBox7.BackColor = Color.Transparent;
             pictureBox7.Image = (Image)resources.GetObject("pictureBox7.Image");
-            pictureBox7.Location = new Point(12, 183);
+            pictureBox7.Location = new Point(14, 244);
+            pictureBox7.Margin = new Padding(3, 4, 3, 4);
             pictureBox7.Name = "pictureBox7";
-            pictureBox7.Size = new Size(45, 33);
+            pictureBox7.Size = new Size(51, 44);
             pictureBox7.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox7.TabIndex = 17;
             pictureBox7.TabStop = false;
@@ -256,9 +274,10 @@
             // 
             pictureBox8.BackColor = Color.Transparent;
             pictureBox8.Image = (Image)resources.GetObject("pictureBox8.Image");
-            pictureBox8.Location = new Point(12, 226);
+            pictureBox8.Location = new Point(14, 301);
+            pictureBox8.Margin = new Padding(3, 4, 3, 4);
             pictureBox8.Name = "pictureBox8";
-            pictureBox8.Size = new Size(45, 33);
+            pictureBox8.Size = new Size(51, 44);
             pictureBox8.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox8.TabIndex = 18;
             pictureBox8.TabStop = false;
@@ -267,9 +286,10 @@
             // 
             pictureBox9.BackColor = Color.Transparent;
             pictureBox9.Image = (Image)resources.GetObject("pictureBox9.Image");
-            pictureBox9.Location = new Point(12, 269);
+            pictureBox9.Location = new Point(14, 359);
+            pictureBox9.Margin = new Padding(3, 4, 3, 4);
             pictureBox9.Name = "pictureBox9";
-            pictureBox9.Size = new Size(45, 33);
+            pictureBox9.Size = new Size(51, 44);
             pictureBox9.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox9.TabIndex = 19;
             pictureBox9.TabStop = false;
@@ -278,9 +298,10 @@
             // 
             pictureBox10.BackColor = Color.Transparent;
             pictureBox10.Image = (Image)resources.GetObject("pictureBox10.Image");
-            pictureBox10.Location = new Point(12, 309);
+            pictureBox10.Location = new Point(14, 412);
+            pictureBox10.Margin = new Padding(3, 4, 3, 4);
             pictureBox10.Name = "pictureBox10";
-            pictureBox10.Size = new Size(45, 33);
+            pictureBox10.Size = new Size(51, 44);
             pictureBox10.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox10.TabIndex = 20;
             pictureBox10.TabStop = false;
@@ -289,9 +310,10 @@
             // 
             pictureBox11.BackColor = Color.Transparent;
             pictureBox11.Image = (Image)resources.GetObject("pictureBox11.Image");
-            pictureBox11.Location = new Point(12, 353);
+            pictureBox11.Location = new Point(14, 471);
+            pictureBox11.Margin = new Padding(3, 4, 3, 4);
             pictureBox11.Name = "pictureBox11";
-            pictureBox11.Size = new Size(45, 33);
+            pictureBox11.Size = new Size(51, 44);
             pictureBox11.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox11.TabIndex = 21;
             pictureBox11.TabStop = false;
@@ -300,19 +322,20 @@
             // 
             pictureBox12.BackColor = Color.Transparent;
             pictureBox12.Image = (Image)resources.GetObject("pictureBox12.Image");
-            pictureBox12.Location = new Point(192, 194);
+            pictureBox12.Location = new Point(219, 259);
+            pictureBox12.Margin = new Padding(3, 4, 3, 4);
             pictureBox12.Name = "pictureBox12";
-            pictureBox12.Size = new Size(502, 241);
+            pictureBox12.Size = new Size(574, 321);
             pictureBox12.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox12.TabIndex = 22;
             pictureBox12.TabStop = false;
             // 
             // frmMenuPrincipal
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(0, 192, 192);
-            ClientSize = new Size(716, 450);
+            ClientSize = new Size(818, 600);
             Controls.Add(pictureBox12);
             Controls.Add(pictureBox11);
             Controls.Add(pictureBox10);
@@ -336,6 +359,7 @@
             Controls.Add(pictureBox1);
             Controls.Add(pictureBox4);
             Controls.Add(pictureBox5);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmMenuPrincipal";
             Text = "frmMenuPrincipal";
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();

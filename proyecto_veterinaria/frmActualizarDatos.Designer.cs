@@ -44,9 +44,10 @@
             // 
             // btnModPropietario
             // 
-            btnModPropietario.Location = new Point(81, 73);
+            btnModPropietario.Location = new Point(93, 97);
+            btnModPropietario.Margin = new Padding(3, 4, 3, 4);
             btnModPropietario.Name = "btnModPropietario";
-            btnModPropietario.Size = new Size(137, 23);
+            btnModPropietario.Size = new Size(157, 31);
             btnModPropietario.TabIndex = 0;
             btnModPropietario.Text = "Modificar Propietario";
             btnModPropietario.UseVisualStyleBackColor = true;
@@ -54,9 +55,10 @@
             // 
             // btnModMascota
             // 
-            btnModMascota.Location = new Point(81, 115);
+            btnModMascota.Location = new Point(93, 153);
+            btnModMascota.Margin = new Padding(3, 4, 3, 4);
             btnModMascota.Name = "btnModMascota";
-            btnModMascota.Size = new Size(137, 23);
+            btnModMascota.Size = new Size(157, 31);
             btnModMascota.TabIndex = 1;
             btnModMascota.Text = "Modificar Mascota";
             btnModMascota.UseVisualStyleBackColor = true;
@@ -64,9 +66,10 @@
             // 
             // btnModConsulta
             // 
-            btnModConsulta.Location = new Point(81, 156);
+            btnModConsulta.Location = new Point(93, 208);
+            btnModConsulta.Margin = new Padding(3, 4, 3, 4);
             btnModConsulta.Name = "btnModConsulta";
-            btnModConsulta.Size = new Size(137, 23);
+            btnModConsulta.Size = new Size(157, 31);
             btnModConsulta.TabIndex = 2;
             btnModConsulta.Text = "Modificar Consulta";
             btnModConsulta.UseVisualStyleBackColor = true;
@@ -74,9 +77,10 @@
             // 
             // btnModVacunas
             // 
-            btnModVacunas.Location = new Point(81, 196);
+            btnModVacunas.Location = new Point(93, 261);
+            btnModVacunas.Margin = new Padding(3, 4, 3, 4);
             btnModVacunas.Name = "btnModVacunas";
-            btnModVacunas.Size = new Size(137, 23);
+            btnModVacunas.Size = new Size(157, 31);
             btnModVacunas.TabIndex = 3;
             btnModVacunas.Text = "Modificar Vacunas";
             btnModVacunas.UseVisualStyleBackColor = true;
@@ -84,9 +88,10 @@
             // 
             // btnModReceta
             // 
-            btnModReceta.Location = new Point(81, 242);
+            btnModReceta.Location = new Point(93, 323);
+            btnModReceta.Margin = new Padding(3, 4, 3, 4);
             btnModReceta.Name = "btnModReceta";
-            btnModReceta.Size = new Size(137, 23);
+            btnModReceta.Size = new Size(157, 31);
             btnModReceta.TabIndex = 4;
             btnModReceta.Text = "Modificar Receta";
             btnModReceta.UseVisualStyleBackColor = true;
@@ -94,9 +99,10 @@
             // 
             // btnModPeluqueria
             // 
-            btnModPeluqueria.Location = new Point(81, 286);
+            btnModPeluqueria.Location = new Point(93, 381);
+            btnModPeluqueria.Margin = new Padding(3, 4, 3, 4);
             btnModPeluqueria.Name = "btnModPeluqueria";
-            btnModPeluqueria.Size = new Size(137, 23);
+            btnModPeluqueria.Size = new Size(157, 31);
             btnModPeluqueria.TabIndex = 5;
             btnModPeluqueria.Text = "Modificar Peluqueria";
             btnModPeluqueria.UseVisualStyleBackColor = true;
@@ -104,9 +110,10 @@
             // 
             // btnModMedico
             // 
-            btnModMedico.Location = new Point(81, 330);
+            btnModMedico.Location = new Point(93, 440);
+            btnModMedico.Margin = new Padding(3, 4, 3, 4);
             btnModMedico.Name = "btnModMedico";
-            btnModMedico.Size = new Size(137, 23);
+            btnModMedico.Size = new Size(157, 31);
             btnModMedico.TabIndex = 6;
             btnModMedico.Text = "Modificar Medico";
             btnModMedico.UseVisualStyleBackColor = true;
@@ -114,9 +121,10 @@
             // 
             // btnSalir
             // 
-            btnSalir.Location = new Point(135, 390);
+            btnSalir.Location = new Point(154, 520);
+            btnSalir.Margin = new Padding(3, 4, 3, 4);
             btnSalir.Name = "btnSalir";
-            btnSalir.Size = new Size(75, 23);
+            btnSalir.Size = new Size(86, 31);
             btnSalir.TabIndex = 7;
             btnSalir.Text = "Salir";
             btnSalir.UseVisualStyleBackColor = true;
@@ -126,9 +134,10 @@
             // 
             pictureBox2.BackColor = Color.Transparent;
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(71, 383);
+            pictureBox2.Location = new Point(81, 511);
+            pictureBox2.Margin = new Padding(3, 4, 3, 4);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(79, 38);
+            pictureBox2.Size = new Size(90, 51);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 9;
             pictureBox2.TabStop = false;
@@ -136,18 +145,19 @@
             // label12
             // 
             label12.AutoSize = true;
-            label12.Location = new Point(107, 36);
+            label12.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label12.Location = new Point(58, 40);
             label12.Name = "label12";
-            label12.Size = new Size(92, 15);
+            label12.Size = new Size(232, 38);
             label12.TabIndex = 55;
             label12.Text = "Actualizar Datos";
             // 
             // frmActualizarDatos
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(0, 192, 192);
-            ClientSize = new Size(316, 450);
+            ClientSize = new Size(361, 600);
             Controls.Add(label12);
             Controls.Add(btnSalir);
             Controls.Add(pictureBox2);
@@ -158,6 +168,7 @@
             Controls.Add(btnModConsulta);
             Controls.Add(btnModMascota);
             Controls.Add(btnModPropietario);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmActualizarDatos";
             Text = "frmActualizarDatos";
             Load += frmActualizarDatos_Load;

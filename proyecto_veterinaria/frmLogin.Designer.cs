@@ -46,24 +46,27 @@
             // 
             // txtUsuario
             // 
-            txtUsuario.Location = new Point(362, 78);
+            txtUsuario.Location = new Point(414, 104);
+            txtUsuario.Margin = new Padding(3, 4, 3, 4);
             txtUsuario.Name = "txtUsuario";
-            txtUsuario.Size = new Size(112, 23);
+            txtUsuario.Size = new Size(127, 27);
             txtUsuario.TabIndex = 0;
             // 
             // txtPassword
             // 
-            txtPassword.Location = new Point(362, 130);
+            txtPassword.Location = new Point(414, 173);
+            txtPassword.Margin = new Padding(3, 4, 3, 4);
             txtPassword.Name = "txtPassword";
             txtPassword.PasswordChar = '*';
-            txtPassword.Size = new Size(112, 23);
+            txtPassword.Size = new Size(127, 27);
             txtPassword.TabIndex = 1;
             // 
             // btnEntrar
             // 
-            btnEntrar.Location = new Point(349, 187);
+            btnEntrar.Location = new Point(399, 249);
+            btnEntrar.Margin = new Padding(3, 4, 3, 4);
             btnEntrar.Name = "btnEntrar";
-            btnEntrar.Size = new Size(98, 23);
+            btnEntrar.Size = new Size(112, 31);
             btnEntrar.TabIndex = 2;
             btnEntrar.Text = "Entrar";
             btnEntrar.UseVisualStyleBackColor = true;
@@ -71,9 +74,10 @@
             // 
             // btnCerrar
             // 
-            btnCerrar.Location = new Point(212, 270);
+            btnCerrar.Location = new Point(242, 360);
+            btnCerrar.Margin = new Padding(3, 4, 3, 4);
             btnCerrar.Name = "btnCerrar";
-            btnCerrar.Size = new Size(135, 23);
+            btnCerrar.Size = new Size(154, 31);
             btnCerrar.TabIndex = 3;
             btnCerrar.Text = "Salir";
             btnCerrar.UseVisualStyleBackColor = true;
@@ -82,27 +86,28 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(275, 86);
+            label1.Location = new Point(314, 115);
             label1.Name = "label1";
-            label1.Size = new Size(47, 15);
+            label1.Size = new Size(59, 20);
             label1.TabIndex = 4;
             label1.Text = "Usuario";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(275, 138);
+            label2.Location = new Point(314, 184);
             label2.Name = "label2";
-            label2.Size = new Size(67, 15);
+            label2.Size = new Size(83, 20);
             label2.TabIndex = 5;
             label2.Text = "Contraseña";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(198, 23);
+            label3.Font = new Font("Segoe UI", 16.2F, FontStyle.Bold);
+            label3.Location = new Point(135, 23);
             label3.Name = "label3";
-            label3.Size = new Size(102, 15);
+            label3.Size = new Size(262, 38);
             label3.TabIndex = 6;
             label3.Text = "Veterinaria Gotitas";
             label3.Click += label3_Click;
@@ -111,9 +116,10 @@
             // 
             pictureBox1.BackColor = Color.Transparent;
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(25, 41);
+            pictureBox1.Location = new Point(29, 55);
+            pictureBox1.Margin = new Padding(3, 4, 3, 4);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(207, 208);
+            pictureBox1.Size = new Size(237, 277);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 7;
             pictureBox1.TabStop = false;
@@ -123,9 +129,10 @@
             // 
             pictureBox2.BackColor = Color.Transparent;
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(147, 263);
+            pictureBox2.Location = new Point(168, 351);
+            pictureBox2.Margin = new Padding(3, 4, 3, 4);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(79, 38);
+            pictureBox2.Size = new Size(90, 51);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 8;
             pictureBox2.TabStop = false;
@@ -134,19 +141,20 @@
             // 
             pictureBox3.BackColor = Color.Transparent;
             pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
-            pictureBox3.Location = new Point(291, 183);
+            pictureBox3.Location = new Point(333, 244);
+            pictureBox3.Margin = new Padding(3, 4, 3, 4);
             pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(72, 32);
+            pictureBox3.Size = new Size(82, 43);
             pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox3.TabIndex = 9;
             pictureBox3.TabStop = false;
             // 
             // frmLogin
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(0, 192, 192);
-            ClientSize = new Size(505, 331);
+            ClientSize = new Size(577, 441);
             Controls.Add(btnEntrar);
             Controls.Add(pictureBox3);
             Controls.Add(btnCerrar);
@@ -157,6 +165,7 @@
             Controls.Add(label1);
             Controls.Add(txtPassword);
             Controls.Add(txtUsuario);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmLogin";
             Text = "frmLogin";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
